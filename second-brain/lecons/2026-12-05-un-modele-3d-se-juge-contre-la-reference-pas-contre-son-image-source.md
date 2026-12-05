@@ -24,10 +24,15 @@ privé » (04/12/2026, 16 h 58 → 22 h 42 UTC), sans accès direct au VPS GPU.
 
 ## La cause
 
-1. **Le fichier a été choisi par son nom.** `zebre_face.png` était le nom
-   donné dans la consigne relayée ; personne n'a ouvert l'image à côté de la
-   référence avant de lancer six heures de GPU. Même famille que le §8 de
-   `CLAUDE.md` : une vérification juste sur le mauvais objet.
+1. **Une décision de la veille n'a pas traversé le relais.** Erwann avait
+   décidé le 04/12 d'oublier cette image et de repartir du zèbre de
+   « Souffler sur les braises » (rappelé par lui le 05/12). La consigne
+   relayée à la session GPU le 04/12 (« lance la génération du zèbre depuis
+   zebre_face.png ») portait encore l'ancien nom, et personne n'a ouvert
+   l'image à côté de la référence avant de lancer la nuit de GPU. Même
+   famille que le §8 de `CLAUDE.md` : une vérification juste sur le mauvais
+   objet. Le résultat ne se lit même pas comme un zèbre : ni rayures ni
+   regard.
 2. **La clôture d'une session ne ferme pas ce qu'elle a loué.** Le plan de la
    session prévoyait « détruire l'instance quand la file est vide » ; la file
    s'est arrêtée sur une question à Erwann, et la destruction avec elle.
@@ -41,4 +46,10 @@ privé » (04/12/2026, 16 h 58 → 22 h 42 UTC), sans accès direct au VPS GPU.
 - **Toute session qui loue un GPU écrit, avant de rendre la main, l'état de
   l'instance** (active / détruite) et son coût horaire. Une question posée à
   Erwann pendant qu'une instance tourne mentionne la facturation en cours.
+- **L'image de départ du zèbre 3D est celle de « Souffler sur les braises »**,
+  pas `Zebre_rasta/zebre_face.png`. Son chemin exact reste à consigner ici
+  dès qu'Erwann l'aura donné.
+- **Une consigne relayée qui nomme un fichier se confronte aux décisions
+  récentes** avant d'engager de l'argent : un nom de fichier recopié d'un
+  message à l'autre survit à la décision qui l'a écarté.
 - **Ne rien régénérer** tant qu'Erwann n'a pas désigné l'image de départ.
