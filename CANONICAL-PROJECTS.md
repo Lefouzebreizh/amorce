@@ -103,21 +103,24 @@ La configuration Vercel doit être auditée avant toute modification destructive
 ## Dépôts autonomes conservés
 
 ### life-organizer
-Ne pas archiver ni supprimer pour l'instant.
+Réconcilié le 9 décembre 2026 — voir `life-organizer/DEPOT-AUTONOME.md`.
 
-Comparaison effectuée avec `amorce/life-organizer` :
-- le dépôt autonome contient encore des fichiers absents de la copie dans `amorce`, notamment des modules calendrier, OCR, documents et leurs tests ;
-- de nombreux fichiers communs ont divergé entre les deux copies.
+La comparaison fichier par fichier avec `amorce/life-organizer` a établi :
+- les fichiers communs divergents sont plus récents dans `amorce` (corrections de sécurité du dépôt autonome absorbées le 2 septembre 2026, puis développements propres) ;
+- les modules présents uniquement dans le dépôt autonome (`calendrier`, `scan_ocr`, `noyau/documents.py`, `noyau/echeances_detectees.py`) ont été **retirés de ce projet par décision du 1er septembre 2026** : `paper-manager/` et `le-coffre/` tiennent les échéances et l'extraction. Leur absence ici est un choix documenté, pas un manque.
 
-Conclusion : **ce n'est pas un doublon sûr à supprimer**. Une fusion de code est nécessaire avant toute suppression.
+Conclusion : **aucun code vivant à fusionner**. Le dépôt autonome peut être archivé comme archive historique des modules retirés ; il ne doit pas être repris comme base de développement.
 
 ### Autres dépôts indépendants à conserver
 - `Lefouzebreizh/lefouzebreizh.github.io`
-- `Lefouzebreizh/roussy_et_zephy`
 - `Lefouzebreizh/tpchiffrage`
 - `Lefouzebreizh/atelier-ia`
 
 Ils restent indépendants tant qu’un audit dédié n’a pas conclu qu’ils sont remplacés par une version dans `amorce`.
+
+Audit dédié du 9 décembre 2026 pour `atelier-ia` : **il n'est pas remplacé par `amorce/artisan-express`**. Ce sont deux couches complémentaires — `atelier-ia` est l'outil interne (moteur de copilote devis avec validation des réponses d'agents, pipeline de prospection local), `amorce/artisan-express` est la page de vente publique (formulaire → courriel). Le seul recouvrement est la prospection, présente des deux côtés sous des formes différentes ; à arbitrer plus tard, sans urgence.
+
+Ménage du 9 décembre 2026 : `artisan-express-v2`, `audit-ia`, `ensemble-pour-sorienter` et `roussy_et_zephy` ont été archivés sur GitHub (lecture seule, restaurables).
 
 ## Dépôts historiques identifiés
 
